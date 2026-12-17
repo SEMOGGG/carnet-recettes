@@ -1,0 +1,7 @@
+#personnel
+liste-courses.txt
+#temporaire
+*.tmp
+brouilles/
+#secrets : jamais sur GitHub
+.env
