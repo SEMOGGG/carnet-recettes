@@ -6,3 +6,5 @@ brouilles/
 #secrets : jamais sur GitHub
 .env
 notes.txt
+*.log
+!garder.log
