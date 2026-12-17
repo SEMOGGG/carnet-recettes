@@ -1,2 +1,5 @@
 1 commit
 5 commits
+__pycache__
+.py[codz]
+.class
