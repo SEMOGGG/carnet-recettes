@@ -2,7 +2,7 @@
 liste-courses.txt
 #temporaire
 *.tmp
-brouilles/
+brouillons/
 #secrets : jamais sur GitHub
 .env
 notes.txt
